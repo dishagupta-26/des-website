@@ -39,6 +39,10 @@ const clientsData = [
     name: 'SIPL-AIPL JV',
     summary: 'Conducted specialized granite, gypsum and civil plastering work for various metro stations.'
   },
+  {
+    name: 'Meghdhoot Chemical Ltd.',
+    summary: 'Complete aesthetic revamp and structural strengthening work for their industrial facility.'
+  },
 ];
 const ongoingProjectsData = [
   // {
@@ -46,8 +50,12 @@ const ongoingProjectsData = [
   //  summary: 'Currently executing civil work for the basement and podium levels of a 42-storey residential tower.'
   //},
   {
-    name: 'Meghdhoot Chemical Ltd.',
-    summary: 'Complete aesthetic revamp and structural strengthening work for their industrial facility.'
+    name: 'Suraksha Smart City, Vasai(E)',
+    summary: 'Gypsum punning and installation of false ceilings in the lobby and PVC ceilings in the toilets.'
+  },
+  {
+    name: 'Siddha Sky, Wadala',
+    summary: 'Post-possession repairs to address leaks in toilets and bathrooms through waterproofing, tiling and plumbing work.'
   },
   {
     name: 'Interchrome Processor Pvt. Ltd.',
